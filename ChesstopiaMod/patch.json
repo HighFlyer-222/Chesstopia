@@ -1,0 +1,203 @@
+{
+	"tribeData": {
+		"chesstopiawhite": {
+			"color": 16777215,
+			"climate": 3,
+			"language": "bu,rz,gor,cth,xas,th,ar,ck,he,im,pe,st,na,nt,dis,tu,rot",
+			"startingTech": [
+				"chesstopiabasic"
+			],
+			"priceTier": 0,
+			"category": 2,
+			"bonus": 0,
+			"startingUnit": "chesstopiaking",
+			"idx": -1
+		},
+		"chesstopiablack": {
+			"color": 3482900,
+			"climate": 8,
+			"language": "gu,rø,lak,bu,gru,tof,fla,ork,lin,ark,ur",
+			"startingTech": [
+				"chesstopiabasic"
+			],
+			"priceTier": 0,
+			"category": 2,
+			"bonus": 0,
+			"startingUnit": "chesstopiaking",
+			"idx": -1
+		}
+	},
+	"unitData": {
+		"chesstopiapawn": {
+			"health": 100,
+			"defence": 0,
+			"movement": 1,
+			"range": 1,
+			"attack": 990,
+			"cost": 2,
+			"unitAbilities": [
+				"chesstopiachess",
+				"chesstopiapawnmovement",
+				"static",
+				"creep"
+			],
+			"weapon": 16,
+			"promotionLimit": 3,
+			"idx": -1
+		},
+		"chesstopiaknight": {
+			"health": 100,
+			"defence": 0,
+			"movement": 99,
+			"range": 99,
+			"attack": 990,
+			"cost": 2,
+			"unitAbilities": [
+				"chesstopiachess",
+				"chesstopiaknightmovement",
+				"static",
+				"creep",
+				"sneak"
+			],
+			"weapon": 16,
+			"promotionLimit": 3,
+			"idx": -1,
+			"prefab": "knight"
+		},
+		"chesstopiarook": {
+			"health": 100,
+			"defence": 0,
+			"movement": 99,
+			"range": 99,
+			"attack": 990,
+			"cost": 2,
+			"unitAbilities": [
+				"chesstopiachess",
+				"chesstopiaorthogonal",
+				"static",
+				"creep",
+				"sneak"
+			],
+			"weapon": 16,
+			"promotionLimit": 3,
+			"idx": -1,
+			"prefab": "catapult"
+		},
+		"chesstopiabishop": {
+			"health": 100,
+			"defence": 0,
+			"movement": 99,
+			"range": 99,
+			"attack": 990,
+			"cost": 2,
+			"unitAbilities": [
+				"chesstopiachess",
+				"chesstopiadiagonal",
+				"static",
+				"creep",
+				"sneak"
+			],
+			"weapon": 16,
+			"promotionLimit": 3,
+			"idx": -1,
+			"prefab": "swordsman"
+		},
+		"chesstopiaqueen": {
+			"health": 100,
+			"defence": 0,
+			"movement": 99,
+			"range": 99,
+			"attack": 990,
+			"cost": 2,
+			"unitAbilities": [
+				"chesstopiachess",
+				"chesstopiaorthogonal",
+				"chesstopiadiagonal",
+				"static",
+				"creep",
+				"sneak"
+			],
+			"weapon": 16,
+			"promotionLimit": 3,
+			"idx": -1,
+			"prefab": "shaman"
+		},
+		"chesstopiaking": {
+			"health": 100,
+			"defence": 0,
+			"movement": 1,
+			"range": 1,
+			"attack": 990,
+			"cost": 2,
+			"unitAbilities": [
+				"chesstopiachess",
+				"static",
+				"creep",
+				"sneak"
+			],
+			"weapon": 16,
+			"promotionLimit": 3,
+			"idx": -1,
+			"prefab": "giant"
+		}
+	},
+	"techData": {
+		"chesstopiabasic": {
+			"techUnlocks": [
+				"organization",
+				"climbing",
+				"fishing",
+				"hunting",
+				"riding"
+			],
+			"unitUnlocks": [
+				"chesstopiapawn",
+				"chesstopiaknight",
+				"chesstopiarook",
+				"chesstopiabishop",
+				"chesstopiaqueen"
+			],
+			"improvementUnlocks": [
+				"city",
+				"ruin",
+				"landfill"
+			],
+			"abilityUnlocks": [
+				"disband"
+			],
+			"movementUnlocks": {
+				"field": 1,
+				"forest": 1,
+				"ice": 1,
+				"wetland": 1,
+				"mountain": 1,
+				"water": 1,
+				"ocean": 1
+			},
+			"cost": 0,
+			"idx": -1
+		}
+	},
+	"unitAbility": {
+		"chesstopiachess": {
+			"idx": -1
+		},
+		"chesstopiaorthogonal": {
+			"idx": -1
+		},
+		"chesstopiadiagonal": {
+			"idx": -1
+		},
+		"chesstopiapawnmovement": {
+			"idx": -1
+		},
+		"chesstopiaknightmovement": {
+			"idx": -1
+		}
+	},
+	"gameMode": {
+		"chesstopia": {
+			"idx": -1
+		}
+	}
+}

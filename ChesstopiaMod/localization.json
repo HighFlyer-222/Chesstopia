@@ -1,0 +1,135 @@
+{
+	"tribes_chesstopiawhite": {
+		"English": "White",
+		"French (France)": "Blanc",
+		"Turkish": "Beyaz"
+	},
+	"tribes_chesstopiawhite_info": {
+		"English": "This peculiar tribe comes from a different world where units are \"pieces\" and only one can move per turn! How strange.\n\nDedicated to protecting their King, they use their limited number of pieces to outsmart the Black pieces.",
+		"French (France)": "Cette tribu étrange vient d'un monde où les unités sont des \"pièces\" et une seule peut se déplacer par tour! Bizarre.\n\nDévoués à protèger leur Roi, ils utilisent leur nombre limité de pièces pour déjouer les pièces Noires.",
+		"Turkish": "Bu enteresan kabile, birimlerin \"taşlar\" olduğu ve tur başına sadece birinin hareket edebildiği farklı bir dünyadan geliyor! Ne kadar garip.\n\nŞahlarını korumaya adanmışlar ve sınırlı sayıdaki taşlarını Siyah taşları alt etmek için kullanırlar."
+	},
+	"tribes_chesstopiawhite_info2": {
+		"English": "{0} can only be played in the Chess game mode, where they get the first turn.",
+		"French (France)": "{0} peut seulement être utilisé dans le mode Échecs, où ils ont le premier tour.",
+		"Turkish": "{0} sadece Satranç modunda kullanılabilir ve ilk hamleyi oynar."
+	},
+	
+	"tribes_chesstopiablack": {
+		"English": "Black",
+		"French (France)": "Noir",
+		"Turkish": "Siyah"
+	},
+	"tribes_chesstopiablack_info": {
+		"English": "This peculiar tribe comes from a different world where units are \"pieces\" and only one can move per turn! How strange.\n\nDedicated to protecting their King, they use their limited number of pieces to outsmart the White pieces.",
+		"French (France)": "Cette tribu étrange vient d'un monde où les unités sont des \"pièces\" et une seule peut se déplacer par tour! Bizarre.\n\nDévoués à protèger leur Roi, ils utilisent leur nombre limité de pièces pour déjouer les pièces Blanches.",
+		"Turkish": "Bu enteresan kabile, birimlerin \"taşlar\" olduğu ve tur başına sadece birinin hareket edebildiği farklı bir dünyadan geliyor! Ne kadar garip.\n\nŞahlarını korumaya adanmışlar ve sınırlı sayıdaki taşlarını Beyaz taşları alt etmek için kullanırlar."
+	},
+	"tribes_chesstopiablack_info2": {
+		"English": "{0} can only be played in the Chess game mode, where they get the second turn.",
+		"French (France)": "{0} peut seulement être utilisé dans le mode Échecs, où ils ont le second tour.",
+		"Turkish": "{0} sadece Satranç modunda kullanılabilir ve ikinci hamleyi oynar."
+	},
+	
+	"unit_names_chesstopiarook": {
+		"English": "Rook",
+		"French (France)": "Tour",
+		"Turkish": "Kale"
+	},
+	"unit_names_chesstopiabishop": {
+		"English": "Bishop",
+		"French (France)": "Fou",
+		"Turkish": "Fil"
+	},
+	"unit_names_chesstopiaknight": {
+		"English": "Knight",
+		"French (France)": "Cavalier",
+		"Turkish": "At"
+	},
+	"unit_names_chesstopiapawn": {
+		"English": "Pawn",
+		"French (France)": "Pion",
+		"Turkish": "Piyon"
+	},
+	"unit_names_chesstopiaqueen": {
+		"English": "Queen",
+		"French (France)": "Dame",
+		"Turkish": "Vezir"
+	},
+	"unit_names_chesstopiaking": {
+		"English": "King",
+		"French (France)": "Roi",
+		"Turkish": "Şah"
+	},
+	
+	"unit_abilities_chesstopiaorthogonal": {
+		"English": "ORTHOGONAL",
+		"French (France)": "ORTHOGONAL",
+		"Turkish": "DÜZ"
+	},
+	"tooltip_ability_chesstopiaorthogonal": {
+		"English": "This unit can only move horizontally and vertically.",
+		"French (France)": "Cette unité peut uniquement se déplacer horizontalement et verticalement.",
+		"Turkish": "Bu birim sadece yatay ve dikey yönde hareket edebilir."
+	},
+	
+	"unit_abilities_chesstopiadiagonal": {
+		"English": "DIAGONAL",
+		"French (France)": "DIAGONAL",
+		"Turkish": "ÇAPRAZ"
+	},
+	"tooltip_ability_chesstopiadiagonal": {
+		"English": "This unit can only move diagonally.",
+		"French (France)": "Cette unité peut uniquement se déplacer diagonalement.",
+		"Turkish": "Bu birim sadece çapraz yönde hareket edebilir."
+	},
+	
+	"unit_abilities_chesstopiapawnmovement": {
+		"English": "PAWN",
+		"French (France)": "PION",
+		"Turkish": "PİYON"
+	},
+	"tooltip_ability_chesstopiapawnmovement": {
+		"English": "This unit can only move forward, and only attack diagonally forward.",
+		"French (France)": "Cette unité peut uniquement se déplacer vers l'avant et attaquer diagonalement vers l'avant.",
+		"Turkish": "Bu birim sadece ileri hareket edebilir ve sadece çapraz yönde ileri saldırabilir."
+	},
+	
+	"unit_abilities_chesstopiaknightmovement": {
+		"English": "KNIGHT",
+		"French (France)": "CAVALIER",
+		"Turkish": "AT"
+	},
+	"tooltip_ability_chesstopiaknightmovement": {
+		"English": "This unit can only move in a 2x3 L shape, and can jump over other units.",
+		"French (France)": "Cette unité peut uniquement se déplacer en forme de L sur 2x3 cases, et peut sauter par-dessus d'autres unités.",
+		"Turkish": "Bu birim sadece 2x3 boyutunda bir L şeklinde hareket edebilir, ve diğer birimlerin üzerinden atlayabilir."
+	},
+	
+	"unit_abilities_chesstopiachess": {
+		"English": "CHESS PIECE",
+		"French (France)": "PIÈCE D'ÉCHECS",
+		"Turkish": "SATRANÇ TAŞI"
+	},
+	"tooltip_ability_chesstopiachess": {
+		"English": "This unit will deactivate all your other units when moved.",
+		"French (France)": "Cette unité désactive toutes vos autres unités lorsqu'elle est déplacée.",
+		"Turkish": "Bu birim hareket edince diğer bütün birimlerini etkisiz hale getirir."
+	},
+	
+	"gamemode_chesstopia": {
+		"English": "Chess",
+		"French (France)": "Échecs",
+		"Turkish": "Satranç"
+	},
+	"gamemode_chesstopia_description": {
+		"English": "Defeat the opponent's King to win",
+		"French (France)": "Éliminez le Roi de l'adversaire pour gagner",
+		"Turkish": "Kazanmak için düşmanın Şahını öldür"
+	},
+	"gamemode_chesstopia_win": {
+		"English": "The King was defeated",
+		"French (France)": "Le Roi a été éliminé",
+		"Turkish": "Şah yenildi"
+	}
+}
